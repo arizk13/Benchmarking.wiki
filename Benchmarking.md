@@ -13,9 +13,9 @@ En comparación de otros lugares la realización de las fotografías utilizan c�
 >
 >Los cuales tienen diferentes capacidades las cuales se muestran a continuación:
 >
-> |Dispositivos |Samsung Galaxy Core2|Samsung A3|Motorola Moto X|
+> |Dispositivos |Motorola G Forte|Samsung A3|Motorola Moto X|
 > |:---|:-----:|:------:|-----:|
-> |Pantalla|TFT LCD|AMOLED 4.5'|AMOLED 4.7'|
+> |Pantalla|IPS LCD|AMOLED 4.5'|AMOLED 4.7'|
 > |Camara trasera|5 Mpx. Flash LED|8 Mpx. Flash LED|10 Mpx. Flash LED|
-> |Camara frontal|0.3 Mpx| 5 Mpx| 1.4 Mpx|
+> |Camara frontal|1.3 Mpx| 5 Mpx| 1.4 Mpx|
 > |Video|HDR|HDR|AVI|

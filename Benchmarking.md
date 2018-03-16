@@ -29,5 +29,7 @@ En comparación de otros lugares la realización de las fotografías utilizan c�
 >|Motorola Morto G5| IPS 5'|13 Mpx| 5 Mpx|FullHD|Snapdragon 430 octa-core a 1,4 GHz|
 >|Alcatel Pixi4 5.5'|IPS TFT|13 Mpx|8 Mpx||MediaTek MT6580|
 >
->### 	Comparativa de fotos 
->
+>### Comparativa de fotos 
+> Fotografía tomada con flash
+
+> Fotografía tomada sin flash
